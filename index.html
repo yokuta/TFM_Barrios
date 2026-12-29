@@ -85,19 +85,24 @@
       background-color: #ffdd57;
     }
   </style>
+<link rel="stylesheet" href="/portfolio-nav.css">
+  <script defer src="/portfolio-nav.js"></script>
 </head>
 <body>
   <div id="particles-js"></div>
   <header class="top-bar">
     <div class="logo">
-      <a href="https://yokuta.github.io/">
-        <img src="https://yokuta.github.io/imagenes/duck.gif" alt="Logo Duck" class="logo-img">
+      <a href="/">
+        <img src="/imagenes/duck.gif" alt="Logo Duck" class="logo-img">
       </a>
     </div>
-    <nav class="menu">
-      <a href="https://yokuta.github.io/proyectos.html">Proyectos</a>
-      <a href="https://yokuta.github.io/sobre-mi.html">Sobre mí</a>
-    </nav>
+    <nav class="menu site-nav">
+        <a href="/proyectos.html" data-i18n="navProjects" data-en="Projects">Proyectos</a>
+        <a href="/contacto.html" data-i18n="navContact" data-en="Contact">Contacto</a>
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button type="button" data-lang="es">ES</button> / <button type="button" data-lang="en">EN</button>
+        </div>
+      </nav>
   </header>
   <div class="content">
     <main>
@@ -127,11 +132,11 @@
           <button class="carousel-btn left" onclick="scrollCarousel(-1)">‹</button>
           <div class="carousel-container">
             <div class="carousel-track" id="carouselTrack">
-              <a href="https://yokuta.github.io/proyectos/Santander/mapa_2022.html" target="_blank">
-                <img src="https://yokuta.github.io/imagenes/proyectos/santandermapa1.png" alt="Mapa provincias">
+              <a href="/proyectos/Santander/mapa_2022.html" target="_blank">
+                <img src="/imagenes/proyectos/santandermapa1.png" alt="Mapa provincias">
               </a>
-              <a href="https://yokuta.github.io/proyectos/Santander/mapa_distritos_no_residentes_2022.html" target="_blank">
-                <img src="https://yokuta.github.io/imagenes/proyectos/santandermapa2.png" alt="Mapa distritos">
+              <a href="/proyectos/Santander/mapa_distritos_no_residentes_2022.html" target="_blank">
+                <img src="/imagenes/proyectos/santandermapa2.png" alt="Mapa distritos">
               </a>
             </div>
           </div>
@@ -152,10 +157,10 @@
       </section>
       <div class="project-links">
         <a href="https://github.com/tuusuario/repositorio-santander" target="_blank">
-          <img src="https://yokuta.github.io/imagenes/github2.png" alt="GitHub">
+          <img src="/imagenes/github2.png" alt="GitHub">
         </a>
         <a href="https://www.linkedin.com/in/tuusuario/" target="_blank">
-          <img src="https://yokuta.github.io/imagenes/linkedin2.png" alt="LinkedIn">
+          <img src="/imagenes/linkedin2.png" alt="LinkedIn">
         </a>
       </div>
     </main>
@@ -189,5 +194,8 @@
     // Auto-scroll (opcional)
     // setInterval(() => scrollCarousel(1), 5000);
   </script>
+<!-- Cloudflare Web Analytics -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8a6f6d77c8e844b3b63d148a38901923"}'></script>
+<!-- End Cloudflare Web Analytics -->
 </body>
 </html>
